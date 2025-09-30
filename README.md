@@ -1,9 +1,9 @@
 # Student Notes Backend
 
-Spring Boot застосунок для управління студентськими нотатками.  
-Проєкт реалізовано як дипломну роботу з використанням архітектури **Controller - Service - Repository**.
+Spring Boot application for managing student notes.  
+This project was implemented as a diploma work using the **Controller - Service - Repository** architecture.
 
-## 🚀 Використані технології
+## 🚀 Technologies Used
 - Java 17
 - Spring Boot
 - Spring Data JPA
@@ -11,11 +11,10 @@ Spring Boot застосунок для управління студентсь�
 - Lombok
 - Maven
 
-## 📌 Основний функціонал
-- Додавання, редагування та видалення студентів
-- Отримання списку студентів та пошук за ID
-- Перевірка унікальності email
-- Розрахунок стипендії на основі середнього балу
-- Статистика по кафедрах (загальна кількість, кількість зі звичайною та підвищеною стипендією)
-- Обробка винятків через `@RestControllerAdvice`
-
+## 📌 Main Features
+- Adding, editing, and deleting students
+- Retrieving the list of students and searching by ID
+- Checking the uniqueness of email addresses
+- Calculating scholarships based on average grade
+- Department statistics (total number of students, number with regular and increased scholarships)
+- Exception handling via `@RestControllerAdvice`
